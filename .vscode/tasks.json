@@ -1,0 +1,35 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Dashboard local",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev",
+				"--prefix",
+				"dashboard",
+				"--",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"5173"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Backend local sin SMTP",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$env:SMTP_HOST=''; $env:SMTP_USER=''; $env:SMTP_PASSWORD=''; $env:SMTP_FROM=''; npm run dev --prefix backend"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

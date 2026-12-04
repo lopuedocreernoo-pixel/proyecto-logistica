@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  postgres_tms:
+    image: postgis/postgis:15-3.3
+    container_name: tms_postgres_local
+    environment:
+      POSTGRES_DB: tms_db_local
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin_password_local
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+
+volumes:
+  postgres_data:

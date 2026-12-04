@@ -1,0 +1,2 @@
+ALTER TABLE vehicles
+    ADD COLUMN IF NOT EXISTS max_weight_kg DECIMAL(10,2);

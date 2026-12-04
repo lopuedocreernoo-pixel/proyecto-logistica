@@ -1,0 +1,27 @@
+name: tms_mobile
+description: Aplicación móvil local para operaciones de logística TMS.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  http_parser: ^4.1.2
+  sqflite: ^2.3.2
+  mobile_scanner: ^5.1.1
+  image_picker: ^1.1.0
+  geolocator: ^13.0.2
+  signature: ^5.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  default-flavor: driver
+  uses-material-design: true

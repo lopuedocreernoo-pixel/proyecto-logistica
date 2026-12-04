@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+storage/delivery-evidence/
+storage/tesseract-cache/
+.demo-jwts.txt
